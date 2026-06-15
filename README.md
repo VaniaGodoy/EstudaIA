@@ -94,7 +94,7 @@ Também foi necessário tempo para testar o funcionamento, identificar problemas
 
 ## 🤖 Uso da Inteligência Artificial no desenvolvimento
 
-A maior parte da estrutura do aplicativo, das ideias e das decisões de funcionamento foram desenvolvidas por mim.
+Alguns trechos da estrutura do aplicativo, das ideias e das decisões de funcionamento foram desenvolvidas por mim mas com as sugestões da IA.
 
 A Inteligência Artificial foi utilizada como ferramenta de apoio para:
 
