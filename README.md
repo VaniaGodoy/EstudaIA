@@ -122,6 +122,6 @@ A experiência foi positiva e contribuiu para o aprendizado de programação e r
 
 ---
 
-## 👩‍💻 Desenvolvido por
+## 👩‍💻 Desenvolvido por:
 
-Projeto acadêmico desenvolvido como parte do curso de Sistemas para Internet.
+ Vania Godoy com o uso da IA para o projeto acadêmico desenvolvido como parte do curso de Especialização em Desenvolvimento de Sistemas para Dispositivos moveis IFSP - Campus São Carlos.
